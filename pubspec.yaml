@@ -1,0 +1,23 @@
+name: beyondbored
+description: A Flutter Meeting Room Booking App
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.20.0
+  cloud_firestore: ^4.9.0
+  firebase_auth: ^6.7.0
+  provider: ^6.0.7
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
